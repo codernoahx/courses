@@ -4,7 +4,6 @@ class ListNode:
         self.next = None
 
 class MyHashSet:
-
     def __init__(self):
         self.set = [ListNode(0) for i in range(10**4)]
 
