@@ -91,3 +91,13 @@
 // console.log(null && undefined) // -> null
 // console.log(null && true) // -> null
 // console.log(true && null) // -> null
+// let caught = 5 * 5;
+// let ten = 10;
+// console.log(ten * ten); // -> 100
+// let x;
+// console.log(x); // -> undefined
+// let one = 1, two = 2, x;
+// console.log(one + two); // -> 3
+// console.log(x); // -> undefined
+// console.log(Math.max(2, 4, 5, 9)); // -> 9
+// console.log(Math.min(2, 1, 4, 8) + 100); // -> 101
