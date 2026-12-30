@@ -10,5 +10,6 @@ def main():
         else:
             print("Division 1")
 
+
 if __name__ == "__main__":
     main()
